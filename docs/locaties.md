@@ -1,17 +1,18 @@
 # Locaties
 
-De plaatsen waar dit universum zich afspeelt.
+De belangrijkste locaties uit het Game of Thrones-universum.
 
-Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
+## Winterfell
 
-## VUL AAN
+Winterfell is het kasteel van de familie Stark.
+Het ligt in het noorden van Westeros en is hun thuisbasis.
 
-VUL AAN: waar ligt deze plek, wie komt er, en waarom is ze belangrijk voor het verhaal?
+## King's Landing
 
-## VUL AAN
+King's Landing is de hoofdstad van de Zeven Koninkrijken.
+Hier staat de IJzeren Troon en wonen de koningen.
 
-VUL AAN
+## The Wall
 
-## VUL AAN
-
-VUL AAN
+The Wall is een grote muur in het noorden van Westeros.
+De Nachtwacht beschermt hier het koninkrijk tegen gevaar uit het noorden.
